@@ -6,6 +6,7 @@
   "scripts": {
     "start": "tsx src/index.ts",
     "serve": "tsx src/acp/runtime.ts",
+    "register": "tsx src/agdp/register.ts",
     "dev": "tsx watch src/index.ts",
     "build": "tsc --noEmit"
   },
