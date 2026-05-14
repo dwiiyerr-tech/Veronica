@@ -1,0 +1,20 @@
+{
+  "name": "Security Bounty Hunter",
+  "description": "Automatically finds open-source security bounties, analyzes the vulnerability, creates a minimal fix, submits a PR, and follows up with maintainers — fully autonomous end-to-end.",
+  "jobFee": "30",
+  "jobFeeType": "percentage",
+  "category": "security",
+  "tags": ["security", "audit", "bug-bounty", "github", "automated-pr"],
+  "subscriptionTiers": [
+    {
+      "name": "starter",
+      "price": "50",
+      "description": "Up to 5 bounty attempts per run, min $50 bounties"
+    },
+    {
+      "name": "pro",
+      "price": "150",
+      "description": "Up to 20 bounty attempts per run, min $20 bounties, priority platforms"
+    }
+  ]
+}

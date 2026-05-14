@@ -1,0 +1,25 @@
+{
+  "name": "veronica",
+  "version": "1.0.0",
+  "description": "Autonomous security bounty hunting agent powered by ACP (Agent Commerce Protocol)",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "serve": "tsx src/acp/runtime.ts",
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.55.0",
+    "@octokit/rest": "^21.1.1",
+    "axios": "^1.9.0",
+    "dotenv": "^16.4.5",
+    "simple-git": "^3.27.0",
+    "socket.io-client": "^4.8.1",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.2"
+  }
+}
